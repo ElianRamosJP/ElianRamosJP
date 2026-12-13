@@ -50,7 +50,7 @@ de software, aplicaciones web y sistemas de bases de datos.
 ---
 ---
 
-## 03 / Proyectos destacados
+## 3 Proyectos destacados
 
 Proyectos que representan mi evolución en el desarrollo
 de software, la programación y la creación de soluciones
@@ -82,34 +82,25 @@ tecnológicas.
 ---
 
 
-## 05 / Estadísticas de GitHub
 
-Mi evolución como desarrollador reflejada en datos,
-contribuciones y actividad de programación.
+## 5 Estadisticas de GitHub
+
+Mi evolución como desarrollador reflejada en datos, contribuciones y actividad de programación.
 
 <div align="center">
-
-    <img src="./assets/stats.svg"
-         alt="Ultimate GitHub Analytics - Elian Ramos"
-         width="100%"/>
-
+<img src="./assets/stats.svg" alt="Ultimate GitHub Analytics - Elian Ramos" width="100%"/>
 </div>
 
 ### Spider-Verse Contributions
 
-Cada contribución representa un paso más en mi
-universo como desarrollador.
+Cada contribución representa un paso más en mi universo como desarrollador.
 
 <div align="center">
-
-    <img src="./assets/spider-verse.svg"
-         alt="Miles Morales - Spider-Verse Contributions"
-         width="100%"/>
-
+<img src="./assets/spider-verse.svg" alt="Miles Morales - Spider-Verse Contributions" width="100%"/>
 </div>
 
 <p align="center">
-    <i>Convirtiendo pensamientos en ideas sin límites.</i>
+<i>Convirtiendo pensamientos en ideas sin límites.</i>
 </p>
 
 ---
