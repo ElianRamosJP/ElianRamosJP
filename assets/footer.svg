@@ -1,0 +1,269 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900"
+     height="200"
+     viewBox="0 0 900 200">
+
+    <title>Elian Ramos - Futuristic Footer</title>
+
+    <!-- DEFINICIONES                      -->
+
+    <defs>
+
+        <linearGradient id="background"
+                        x1="0%" y1="0%"
+                        x2="100%" y2="100%">
+
+            <stop offset="0%" stop-color="#0D1117"/>
+            <stop offset="100%" stop-color="#101827"/>
+
+        </linearGradient>
+
+        <linearGradient id="light">
+
+            <stop offset="0%"
+                  stop-color="#34D399"
+                  stop-opacity="0"/>
+
+            <stop offset="50%"
+                  stop-color="#34D399"/>
+
+            <stop offset="100%"
+                  stop-color="#60A5FA"
+                  stop-opacity="0"/>
+
+        </linearGradient>
+
+        <filter id="glow"
+                x="-50%" y="-50%"
+                width="200%" height="200%">
+
+            <feGaussianBlur stdDeviation="2"
+                            result="blur"/>
+
+            <feMerge>
+                <feMergeNode in="blur"/>
+                <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+
+        </filter>
+
+        <!-- Escritura del comando -->
+
+        <clipPath id="commandClip">
+
+            <rect x="25" y="43"
+                  width="0" height="25">
+
+                <animate
+                    attributeName="width"
+                    values="0;190;190;0"
+                    keyTimes="0;0.15;0.98;1"
+                    dur="12s"
+                    repeatCount="indefinite"/>
+
+            </rect>
+
+        </clipPath>
+
+        <!-- Escritura de la frase -->
+
+        <clipPath id="phraseClip">
+
+            <rect x="185" y="78"
+                  width="0" height="35">
+
+                <animate
+                    attributeName="width"
+                    values="0;0;550;550;0"
+                    keyTimes="0;0.18;0.48;0.98;1"
+                    dur="12s"
+                    repeatCount="indefinite"/>
+
+            </rect>
+
+        </clipPath>
+
+        <clipPath id="lightClip">
+
+            <rect x="25" y="147"
+                  width="850" height="6"/>
+
+        </clipPath>
+
+    </defs>
+
+    <!-- FONDO PRINCIPAL                   -->
+
+    <rect x="1" y="1"
+          width="898" height="198"
+          rx="12"
+          fill="url(#background)"
+          stroke="#334155"/>
+
+    <!-- Borde animado -->
+
+    <rect x="1" y="1"
+          width="898" height="198"
+          rx="12"
+          fill="none"
+          stroke="#34D399"
+          stroke-opacity="0.3">
+
+        <animate
+            attributeName="stroke-opacity"
+            values="0.1;0.6;0.1"
+            dur="4s"
+            repeatCount="indefinite"/>
+
+    </rect>
+
+    <!-- BARRA DE TERMINAL                 -->
+
+    <rect x="2" y="2"
+          width="896" height="35"
+          rx="10"
+          fill="#161B22"/>
+
+    <circle cx="23" cy="19"
+            r="5" fill="#F87171"/>
+
+    <circle cx="43" cy="19"
+            r="5" fill="#FBBF24"/>
+
+    <circle cx="63" cy="19"
+            r="5" fill="#34D399"/>
+
+    <text x="450" y="24"
+          text-anchor="middle"
+          font-family="Consolas, monospace"
+          font-size="12"
+          fill="#94A3B8">
+
+        elian@github: ~/exit
+
+    </text>
+
+    <!-- COMANDO DE TERMINAL               -->
+
+    <text x="25" y="62"
+          font-family="Consolas, monospace"
+          font-size="14"
+          fill="#34D399"
+          clip-path="url(#commandClip)">
+
+        $ echo $PHILOSOPHY
+
+    </text>
+
+    <!-- FRASE PERSONAL                    -->
+
+    <text x="450" y="101"
+          text-anchor="middle"
+          font-family="Consolas, monospace"
+          font-size="19"
+          font-weight="bold"
+          fill="#F1F5F9"
+          clip-path="url(#phraseClip)">
+
+        Convirtiendo pensamientos en ideas sin límites.
+
+    </text>
+
+    <!-- IDENTIDAD                         -->
+
+    <text x="450" y="127"
+          text-anchor="middle"
+          font-family="Consolas, monospace"
+          font-size="12"
+          letter-spacing="2"
+          fill="#60A5FA"
+          opacity="0">
+
+          ¡¡¡............!!!
+
+        <animate
+            attributeName="opacity"
+            values="0;0;1;0.6;1;1;0"
+            keyTimes="0;0.48;0.55;0.65;0.75;0.98;1"
+            dur="12s"
+            repeatCount="indefinite"/>
+
+    </text>
+
+    <!-- LÍNEA LUMINOSA                    -->
+
+    <line x1="25" y1="150"
+          x2="875" y2="150"
+          stroke="#334155"/>
+
+    <g clip-path="url(#lightClip)">
+
+        <rect x="-300" y="149"
+              width="300" height="2"
+              fill="url(#light)"
+              filter="url(#glow)">
+
+            <animate
+                attributeName="x"
+                values="-300;900"
+                dur="4s"
+                repeatCount="indefinite"/>
+
+        </rect>
+
+    </g>
+
+    <!-- ESTADO DEL SISTEMA                -->
+
+    <circle cx="30" cy="176"
+            r="4"
+            fill="#34D399"
+            filter="url(#glow)">
+
+        <animate
+            attributeName="opacity"
+            values="1;0.2;1"
+            dur="2s"
+            repeatCount="indefinite"/>
+
+    </circle>
+
+    <text x="43" y="180"
+          font-family="Consolas, monospace"
+          font-size="11"
+          fill="#34D399">
+
+        SYSTEM ONLINE
+
+    </text>
+
+    <!-- MENSAJE FINAL                     -->
+
+    <text x="858" y="180"
+          text-anchor="end"
+          font-family="Consolas, monospace"
+          font-size="11"
+          fill="#94A3B8">
+
+        TO BE CONTINUED...
+
+    </text>
+
+    <!-- Cursor parpadeante -->
+
+    <rect x="866" y="169"
+          width="7" height="13"
+          rx="1"
+          fill="#34D399">
+
+        <animate
+            attributeName="opacity"
+            values="1;0;1"
+            dur="1s"
+            calcMode="discrete"
+            repeatCount="indefinite"/>
+
+    </rect>
+
+</svg>

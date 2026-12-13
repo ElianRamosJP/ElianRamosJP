@@ -106,6 +106,10 @@ Cada contribución representa un paso más en mi universo como desarrollador.
 ---
 ---
 
+<div align="center">
+<img src="./assets/footer.svg" alt="Elian Ramos - Futuristic Footer" width="100%"/>
+</div>
+
 
 
 
