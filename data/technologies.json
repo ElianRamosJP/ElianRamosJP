@@ -1,0 +1,49 @@
+
+{
+    "lenguajes": [
+        "Java",
+        "Python",
+        "JavaScript"
+    ],
+    "frontend": [
+        "HTML5",
+        "CSS3",
+        "Svelte"
+    ],
+    "backend": [
+        "FastAPI",
+        "SQLAlchemy",
+        "Pydantic"
+    ],
+    "database": [
+        "PostgreSQL",
+        "MySQL",
+        "SQL Server"
+    ],
+    "tools": [
+        "Git",
+        "GitHub",
+        "VS Code",
+        "NetBeans",
+        {
+            "nombre": "Apidog",
+            "icono": "AD",
+            "color": "#6366F1"
+        },
+        {
+            "nombre": "Docker",
+            "icono": "DK",
+            "color": "#2496ED"
+        },
+        {
+            "nombre": "pgAdmin",
+            "icono": "PG",
+            "color": "#336791"
+        },
+        {
+            "nombre": "Figma",
+            "icono": "FG",
+            "color": "#A259FF"
+        }
+    ]
+}

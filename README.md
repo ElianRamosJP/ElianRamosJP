@@ -1,112 +1,121 @@
-# 👨‍💻 Elian Ramos — Estudiante de Ingeniería de Sistemas
 
-> 💻 Desarrollador Junior | 🛡️ Entusiasta de la Ciberseguridad | 🚀 Siempre aprendiendo
+
+<div align="center">
+    <img
+        src="./assets/banner.svg"
+        alt="Elian Ramos - Estudiante de Ingeniería de Sistemas"
+        width="100%"
+    />
+</div>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=850&height=60&lines=No%20siempre%20se%20esta%20preparado%2C%20Solo%20es%20un%20salto%20de%20fe." alt="Presentación animada"/>
+</div>
+
+---
+---
+## 1 Sobre mí
+
+Hola, soy **Elian Ramos** 👋
+
+Estudiante de Ingeniería de Sistemas apasionado por el
+desarrollo de software, la tecnología y la ciberseguridad.
+
+Mi objetivo es transformar ideas en soluciones tecnológicas
+mediante la programación, la creatividad y el aprendizaje continuo.
+
+<div align="center">
+    <img src="./assets/about.svg"
+         width="100%"
+         alt="Perfil de Elian Ramos en Python. Estudiante de Ingeniería de Sistemas, interesado en desarrollo de software, bases de datos y ciberseguridad. Proyecto actual: StudyHub."/>
+</div>
+
+<p align="center">
+    <i>«Convirtiendo pensamientos en ideas sin límites».</i>
+</p>
+
+---
+---
+## 2 Tecnologías y herramientas
+
+Tecnologías que utilizo y estudio para desarrollar soluciones
+de software, aplicaciones web y sistemas de bases de datos.
+
+<div align="center">
+    <img src="./assets/technologies.svg"
+         alt="Tech Terminal - Elian Ramos"
+         width="100%"/>
+</div>
+
+---
+---
+
+## 03 / Proyectos destacados
+
+Proyectos que representan mi evolución en el desarrollo
+de software, la programación y la creación de soluciones
+tecnológicas.
+
+<div align="center">
+    <img src="./assets/projects.svg"
+         alt="Futuristic Project Terminal - Elian Ramos"
+         width="100%"/>
+</div>
+
+<!-- PROJECTS:START -->
+
+### Repositorios
+
+| Proyecto | Acceso |
+|---|---|
+| StudyHub | Repositorio privado |
+| Carga Docente | [Frontend](https://github.com/ElianRamosJP/FRONTED-Carga-Docente) · [Backend](https://github.com/ElianRamosJP/API---Carga-Docente) |
+| API Cafetería | [Repositorio](https://github.com/ElianRamosJP/API-CAFETERIA) |
+| ONEMARKET | [Repositorio](https://github.com/ElianRamosJP/ONEMARKET) |
+
+<!-- PROJECTS:END -->
 
 ---
 
-## 🧑‍💻 Sobre mí
 
-Hola, soy Elian 👋
-
-Soy estudiante de Ingeniería de Sistemas apasionado por la
-programación, el desarrollo de software, las bases de datos
-y la ciberseguridad.
-
-Me gusta crear proyectos, aprender nuevas tecnologías y
-convertir ideas en soluciones mediante el código.
-
-Actualmente estoy fortaleciendo mis conocimientos en
-desarrollo de software, bases de datos y seguridad informática.
-
-## 🛠️ Tecnologías
-
-### Lenguajes
-
-![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=white)
-
-### Bases de datos
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-000000?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-
-### Herramientas
-
-![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![NetBeans](https://img.shields.io/badge/NetBeans-000000?style=for-the-badge&logo=apache-netbeans-ide&logoColor=white)
 
 ---
 
-## 🚀 Proyectos
 
-### 🛒 ONEMARKET
+## 05 / Estadísticas de GitHub
 
-Proyecto de comercio electrónico desarrollado como parte de
-mi aprendizaje en desarrollo web.
+Mi evolución como desarrollador reflejada en datos,
+contribuciones y actividad de programación.
 
-**Tecnologías:** HTML · CSS
+<div align="center">
 
----
+    <img src="./assets/stats.svg"
+         alt="Ultimate GitHub Analytics - Elian Ramos"
+         width="100%"/>
 
-### 📋 Agenda de Contactos
+</div>
 
-Aplicación para gestionar contactos, desarrollada como
-proyecto de programación.
+### Spider-Verse Contributions
 
-**Tecnologías:** Python · Tkinter · JSON
+Cada contribución representa un paso más en mi
+universo como desarrollador.
 
----
+<div align="center">
 
-### 🎲 Juego de Dados
+    <img src="./assets/spider-verse.svg"
+         alt="Miles Morales - Spider-Verse Contributions"
+         width="100%"/>
 
-Proyecto desarrollado para practicar lógica de programación
-y programación orientada a objetos.
+</div>
 
-**Tecnologías:** Java
-
----
-
-### 🎬 Sistema de Cine
-
-Proyecto de base de datos para gestionar películas,
-clientes, funciones y ventas.
-
-**Tecnologías:** SQL · PostgreSQL
+<p align="center">
+    <i>Convirtiendo pensamientos en ideas sin límites.</i>
+</p>
 
 ---
-
-## 🛡️ Ciberseguridad
-
-🔐 Interés en seguridad informática
-
-🖥️ Sistemas operativos
-
-🌐 Redes
-
-🔎 Análisis de vulnerabilidades
-
-🔑 Seguridad de aplicaciones
-
 ---
 
-## 📊 GitHub
 
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=dark)
 
-![Lenguajes más utilizados](https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=dark)
 
----
 
-## ⚡ Actualmente
-
-```text
-🎓 Estudiando Ingeniería de Sistemas
-💻 Desarrollando proyectos
-🛡️ Aprendiendo Ciberseguridad
-📚 Mejorando mis habilidades
-🚀 Construyendo mi portafolio

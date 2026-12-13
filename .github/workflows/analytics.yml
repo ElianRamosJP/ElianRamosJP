@@ -1,0 +1,119 @@
+
+name: Ultimate GitHub Analytics
+
+on:
+
+  # Actualización automática cada 12 horas #
+  schedule:
+    - cron: "0 0,12 * * *"
+
+  # Permitir ejecución manual #
+  workflow_dispatch:
+
+  # Ejecutar cuando se modifiquen los generadores #
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/github_api.py"
+      - "scripts/generate_stats.py"
+      - "scripts/generate_spider_verse.py"
+      - ".github/workflows/analytics.yml"
+
+# PERMISOS PARA ACTUALIZAR EL REPOSITORIO #
+
+permissions:
+  contents: write
+
+# EVITAR EJECUCIONES SIMULTANEAS #
+
+concurrency:
+  group: github-analytics
+  cancel-in-progress: false
+
+jobs:
+
+  update-analytics:
+
+    name: Actualizar estadísticas y Spider-Verse
+
+    runs-on: ubuntu-latest
+
+    timeout-minutes: 15
+
+    steps:
+
+      
+      # 1. DESCARGAR REPOSITORIO
+     
+
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      
+      # 2. CONFIGURAR PYTHON
+   
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      
+      # 3. CONSULTAR GITHUB API #
+      
+
+      - name: Obtener estadísticas reales
+        env:
+          ANALYTICS_TOKEN: ${{ secrets.ANALYTICS_TOKEN }}
+        run: python scripts/github_api.py
+
+     
+      # 4. GENERAR DASHBOARD #
+      
+
+      - name: Generar Ultimate Analytics
+        run: python scripts/generate_stats.py
+
+      
+      # 5. GENERAR SPIDER-VERSE #
+     
+
+      - name: Generar Spider-Verse
+        run: python scripts/generate_spider_verse.py
+
+      
+      # 6. VALIDAR ARCHIVOS #
+      
+
+      - name: Validar JSON y SVG
+        run: |
+          python -m json.tool data/github_stats.json > /dev/null
+
+          python -c "
+          import xml.etree.ElementTree as ET
+          ET.parse('assets/stats.svg')
+          ET.parse('assets/spider-verse.svg')
+          print('Archivos SVG válidos')
+          "
+
+    
+      # 7. GUARDAR CAMBIOS #
+
+      - name: Actualizar repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/github_stats.json
+          git add assets/stats.svg
+          git add assets/spider-verse.svg
+
+          if git diff --cached --quiet; then
+            echo "No hay cambios disponibles."
+          else
+            git commit -m "chore: actualizar GitHub Analytics y Spider-Verse"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

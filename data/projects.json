@@ -1,0 +1,85 @@
+
+{
+    "proyectos": [
+        {
+            "nombre": "StudyHub",
+            "tipo": "Full Stack",
+            "descripcion": "Plataforma de gestión académica.",
+            "detalle": "Organización de materias, tareas, horarios y calificaciones.",
+            "tecnologias": [
+                "Python",
+                "FastAPI",
+                "PostgreSQL",
+                "JavaScript"
+            ],
+            "estado": "En desarrollo",
+            "color": "#34D399",
+            "destacado": true,
+            "publico": false,
+            "repositorios": []
+        },
+        {
+            "nombre": "Carga Docente",
+            "tipo": "Proyecto académico",
+            "descripcion": "Sistema de carga docente.",
+            "detalle": "Frontend y backend.",
+            "tecnologias": [
+                "Python",
+                "Svelte"
+            ],
+            "estado": "Proyecto académico",
+            "color": "#60A5FA",
+            "destacado": false,
+            "publico": true,
+            "repositorios": [
+                {
+                    "nombre": "Frontend",
+                    "url": "https://github.com/ElianRamosJP/FRONTED-Carga-Docente"
+                },
+                {
+                    "nombre": "Backend",
+                    "url": "https://github.com/ElianRamosJP/API---Carga-Docente"
+                }
+            ]
+        },
+        {
+            "nombre": "API Cafetería",
+            "tipo": "Backend",
+            "descripcion": "Desarrollo de una API.",
+            "detalle": "Proyecto de programación backend.",
+            "tecnologias": [
+                "JavaScript"
+            ],
+            "estado": "Proyecto académico",
+            "color": "#FBBF24",
+            "destacado": false,
+            "publico": true,
+            "repositorios": [
+                {
+                    "nombre": "Repositorio",
+                    "url": "https://github.com/ElianRamosJP/API-CAFETERIA"
+                }
+            ]
+        },
+        {
+            "nombre": "ONEMARKET",
+            "tipo": "Frontend",
+            "descripcion": "Comercio electrónico.",
+            "detalle": "Desarrollo de una interfaz web.",
+            "tecnologias": [
+                "HTML5",
+                "CSS3"
+            ],
+            "estado": "Proyecto académico",
+            "color": "#A78BFA",
+            "destacado": false,
+            "publico": true,
+            "repositorios": [
+                {
+                    "nombre": "Repositorio",
+                    "url": "https://github.com/ElianRamosJP/ONEMARKET"
+                }
+            ]
+        }
+    ]
+}

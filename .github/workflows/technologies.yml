@@ -1,0 +1,43 @@
+
+name: Actualizar tecnologías
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'data/technologies.json'
+      - 'scripts/generate_technologies.py'
+      - 'assets/technologies-template.svg'
+      - '.github/workflows/technologies.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generar tecnologías
+        run: python scripts/generate_technologies.py
+
+      - name: Guardar cambios
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
+          git add assets/technologies.svg
+
+          if ! git diff --cached --quiet; then
+            git commit -m 'Actualizar tecnologías automáticamente'
+            git push
+          fi

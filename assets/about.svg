@@ -1,0 +1,113 @@
+
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="330"
+     viewBox="0 0 900 330">
+
+    <title>Perfil de Elian Ramos en Python</title>
+
+    <!-- FONDO DEL EDITOR-->
+
+    <rect x="1" y="1"
+          width="898" height="328"
+          rx="12"
+          fill="#0D1117"
+          stroke="#334155"/>
+
+    <!-- BARRA SUPERIOR -->
+
+    <path d="M13 1 H887 Q899 1 899 13
+             V42 H1 V13 Q1 1 13 1"
+          fill="#161B22"/>
+
+    <!-- BOTONES DECORATIVOS -->
+
+    <circle cx="23" cy="22" r="6" fill="#F87171"/>
+    <circle cx="43" cy="22" r="6" fill="#FBBF24"/>
+    <circle cx="63" cy="22" r="6" fill="#34D399"/>
+
+    <!-- NOMBRE DEL ARCHIVO -->
+
+    <text x="450" y="27"
+          text-anchor="middle"
+          font-family="monospace"
+          font-size="13"
+          fill="#94A3B8">perfil.py</text>
+
+    <path d="M1 42 H899" stroke="#334155"/>
+
+    <!-- NUMERACION DE LAS LINEAS  -->
+    
+    <g font-family="monospace"
+       font-size="14"
+       fill="#64748B">
+
+        <text x="28" y="70">1</text>
+        <text x="28" y="94">2</text>
+        <text x="28" y="118">3</text>
+        <text x="28" y="142">4</text>
+        <text x="28" y="166">5</text>
+        <text x="28" y="190">6</text>
+        <text x="28" y="214">7</text>
+        <text x="28" y="238">8</text>
+        <text x="28" y="262">9</text>
+        <text x="28" y="286">10</text>
+
+    </g>
+
+    <!-- CODIGO PYTHON -->
+
+    <g font-family="monospace" font-size="16">
+
+        <text x="65" y="70" fill="#C084FC">class ElianRamos:</text>
+
+        <text x="103" y="94" fill="#C084FC">def __init__(self):</text>
+
+        <text x="142" y="118" fill="#93C5FD">self.carrera = "Ingeniería de Sistemas"</text>
+
+        <text x="142" y="142" fill="#93C5FD">self.intereses = [</text>
+
+        <text x="180" y="166" fill="#86EFAC">"Desarrollo de software",</text>
+
+        <text x="180" y="190" fill="#86EFAC">"Bases de datos",</text>
+
+        <text x="180" y="214" fill="#86EFAC">"Ciberseguridad"</text>
+
+        <text x="142" y="238" fill="#93C5FD">]</text>
+
+        <text x="142" y="262" fill="#93C5FD">self.proyecto_actual = "StudyHub"</text>
+
+        <text x="142" y="286" fill="#93C5FD">self.estado = "Aprendizaje continuo"</text>
+
+    </g>
+
+    <!-- INDICADOR ANIMADO -->
+
+    <circle cx="23" cy="310"
+            r="4" fill="#34D399">
+
+        <animate attributeName="opacity"
+                 values="1;0.3;1"
+                 dur="2s"
+                 repeatCount="indefinite"/>
+
+    </circle>
+
+    <!-- ESTADO INFERIOR -->
+
+    <text x="36" y="314"
+          font-family="monospace"
+          font-size="11"
+          fill="#34D399">
+        EN CONSTANTE APRENDIZAJE
+    </text>
+
+    <text x="875" y="314"
+          text-anchor="end"
+          font-family="monospace"
+          font-size="11"
+          fill="#94A3B8">
+        Python | UTF-8
+    </text>
+
+</svg>
