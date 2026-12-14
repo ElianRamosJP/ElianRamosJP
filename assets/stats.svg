@@ -191,7 +191,7 @@
           font-size="34"
           font-weight="bold"
           text-anchor="start">
-        9
+        11
     </text>
     
     <line x1="40" y1="192"
@@ -380,7 +380,7 @@
           font-size="34"
           font-weight="bold"
           text-anchor="start">
-        15
+        17
     </text>
     
     <line x1="40" y1="293"
@@ -1211,35 +1211,35 @@
     </text>
     
         <rect x="494.5384615384615"
-              y="493.3333333333333"
+              y="420.0"
               width="24.0"
-              height="36.666666666666664"
+              height="110.0"
               rx="3"
               fill="url(#barGradient)">
 
             <animate attributeName="height"
                      from="0"
-                     to="36.666666666666664"
+                     to="110.0"
                      begin="1.96s"
                      dur="0.8s"
                      fill="freeze"/>
 
             <animate attributeName="y"
                      from="530"
-                     to="493.3333333333333"
+                     to="420.0"
                      begin="1.96s"
                      dur="0.8s"
                      fill="freeze"/>
 
         </rect>
         
-    <text x="506.5384615384615" y="487.3333333333333"
+    <text x="506.5384615384615" y="414.0"
           fill="#34D399"
           font-family="Consolas, monospace"
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        1
+        3
     </text>
     
     <text x="506.5384615384615" y="544"
@@ -1484,7 +1484,7 @@
           font-size="26"
           font-weight="bold"
           text-anchor="middle">
-        15
+        17
     </text>
     
     <text x="163.0" y="637"
@@ -1532,7 +1532,7 @@
           font-size="26"
           font-weight="bold"
           text-anchor="middle">
-        1 días
+        2 días
     </text>
     
     <text x="450.0" y="637"
@@ -1580,7 +1580,7 @@
           font-size="26"
           font-weight="bold"
           text-anchor="middle">
-        1 días
+        2 días
     </text>
     
     <text x="737.0" y="637"
@@ -1638,7 +1638,7 @@
           font-size="10"
           font-weight="normal"
           text-anchor="end">
-        ACTUALIZADO: 2026-12-13 UTC
+        ACTUALIZADO: 2026-12-14 UTC
     </text>
     
     <text x="450" y="703"
@@ -1647,7 +1647,7 @@
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        Período: 2025-12-07 / 2026-12-12
+        Período: 2025-12-14 / 2026-12-13
     </text>
     
 
