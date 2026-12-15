@@ -1735,7 +1735,7 @@
               width="12"
               height="11"
               rx="2"
-              fill="#8B1D35">
+              fill="#4C1524">
 
             <title>
                 2026-02-23:
@@ -2533,7 +2533,7 @@
               width="12"
               height="11"
               rx="2"
-              fill="#8B1D35">
+              fill="#4C1524">
 
             <title>
                 2026-04-24:
@@ -4194,7 +4194,7 @@
               width="12"
               height="11"
               rx="2"
-              fill="#FF647C">
+              fill="#EF233C">
 
             <title>
                 2026-08-27:
@@ -4528,7 +4528,7 @@
               width="12"
               height="11"
               rx="2"
-              fill="#FF647C">
+              fill="#EF233C">
 
             <title>
                 2026-09-21:
@@ -4732,7 +4732,7 @@
               width="12"
               height="11"
               rx="2"
-              fill="#FF647C">
+              fill="#EF233C">
 
             <title>
                 2026-10-06:
@@ -5079,7 +5079,7 @@
               width="12"
               height="11"
               rx="2"
-              fill="#FF647C">
+              fill="#EF233C">
 
             <title>
                 2026-11-01:
@@ -5478,11 +5478,11 @@
               width="12"
               height="11"
               rx="2"
-              fill="#21262D">
+              fill="#8B1D35">
 
             <title>
                 2026-12-01:
-                0 contribuciones
+                2 contribuciones
             </title>
 
         </rect>
@@ -5504,11 +5504,11 @@
               width="12"
               height="11"
               rx="2"
-              fill="#21262D">
+              fill="#4C1524">
 
             <title>
                 2026-12-03:
-                0 contribuciones
+                1 contribuciones
             </title>
 
         </rect>
@@ -5517,11 +5517,11 @@
               width="12"
               height="11"
               rx="2"
-              fill="#21262D">
+              fill="#4C1524">
 
             <title>
                 2026-12-04:
-                0 contribuciones
+                1 contribuciones
             </title>
 
         </rect>
@@ -5569,11 +5569,11 @@
               width="12"
               height="11"
               rx="2"
-              fill="#21262D">
+              fill="#FF647C">
 
             <title>
                 2026-12-08:
-                0 contribuciones
+                4 contribuciones
             </title>
 
         </rect>
@@ -5582,11 +5582,11 @@
               width="12"
               height="11"
               rx="2"
-              fill="#21262D">
+              fill="#4C1524">
 
             <title>
                 2026-12-09:
-                0 contribuciones
+                1 contribuciones
             </title>
 
         </rect>
@@ -5595,11 +5595,11 @@
               width="12"
               height="11"
               rx="2"
-              fill="#21262D">
+              fill="#4C1524">
 
             <title>
                 2026-12-10:
-                0 contribuciones
+                1 contribuciones
             </title>
 
         </rect>
@@ -5608,11 +5608,11 @@
               width="12"
               height="11"
               rx="2"
-              fill="#21262D">
+              fill="#4C1524">
 
             <title>
                 2026-12-11:
-                0 contribuciones
+                1 contribuciones
             </title>
 
         </rect>
@@ -5621,7 +5621,7 @@
               width="12"
               height="11"
               rx="2"
-              fill="#EF233C">
+              fill="#8B1D35">
 
             <title>
                 2026-12-12:
@@ -5638,7 +5638,33 @@
 
             <title>
                 2026-12-13:
+                2 contribuciones
+            </title>
+
+        </rect>
+        
+        <rect x="828" y="296"
+              width="12"
+              height="11"
+              rx="2"
+              fill="#4C1524">
+
+            <title>
+                2026-12-14:
                 1 contribuciones
+            </title>
+
+        </rect>
+        
+        <rect x="828" y="310"
+              width="12"
+              height="11"
+              rx="2"
+              fill="#21262D">
+
+            <title>
+                2026-12-15:
+                0 contribuciones
             </title>
 
         </rect>
@@ -5678,7 +5704,7 @@
           font-family="Consolas, monospace"
           font-size="12">
 
-        17 CONTRIBUCIONES
+        30 CONTRIBUCIONES
 
     </text>
 

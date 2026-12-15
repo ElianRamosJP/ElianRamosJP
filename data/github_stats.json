@@ -1,48 +1,54 @@
 {
     "usuario": "ElianRamosJP",
-    "actualizado": "2026-12-14T03:00:47.820951+00:00",
+    "actualizado": "2026-12-15T09:17:30.417300+00:00",
     "periodo": {
         "inicio": "2025-12-14",
-        "fin": "2026-12-13"
+        "fin": "2026-12-15"
     },
     "estadisticas": {
-        "repositorios": 5,
+        "repositorios": 6,
         "estrellas": 0,
         "forks": 0,
-        "commits": 11,
+        "commits": 23,
         "pull_requests": 0,
         "issues": 0,
         "revisiones": 0,
-        "contribuciones": 17
+        "contribuciones": 30
     },
     "rachas": {
-        "actual": 2,
-        "mas_larga": 2
+        "actual": 7,
+        "mas_larga": 7
     },
     "lenguajes": [
         {
             "nombre": "Svelte",
             "bytes": 175299,
-            "porcentaje": 59.84,
+            "porcentaje": 45.9,
             "color": "#FF3E00"
         },
         {
             "nombre": "Python",
-            "bytes": 84700,
-            "porcentaje": 28.91,
+            "bytes": 111901,
+            "porcentaje": 29.3,
             "color": "#3776AB"
         },
         {
             "nombre": "JavaScript",
-            "bytes": 31929,
-            "porcentaje": 10.9,
+            "bytes": 49592,
+            "porcentaje": 12.99,
             "color": "#F7DF1E"
         },
         {
-            "nombre": "HTML",
-            "bytes": 1037,
-            "porcentaje": 0.35,
-            "color": "#E34F26"
+            "nombre": "CSS",
+            "bytes": 25577,
+            "porcentaje": 6.7,
+            "color": "#A78BFA"
+        },
+        {
+            "nombre": "Otros",
+            "bytes": 19508,
+            "porcentaje": 5.11,
+            "color": "#64748B"
         }
     ],
     "actividad_mensual": [
@@ -96,7 +102,7 @@
         },
         {
             "mes": "2026-12",
-            "contribuciones": 3
+            "contribuciones": 16
         }
     ],
     "calendario": [
@@ -602,7 +608,7 @@
             "semana": 10,
             "dia": 1,
             "contribuciones": 1,
-            "color": "#40c463"
+            "color": "#9be9a8"
         },
         {
             "fecha": "2026-02-24",
@@ -1022,7 +1028,7 @@
             "semana": 18,
             "dia": 5,
             "contribuciones": 1,
-            "color": "#40c463"
+            "color": "#9be9a8"
         },
         {
             "fecha": "2026-04-25",
@@ -1897,7 +1903,7 @@
             "semana": 36,
             "dia": 4,
             "contribuciones": 3,
-            "color": "#216e39"
+            "color": "#30a14e"
         },
         {
             "fecha": "2026-08-28",
@@ -2072,7 +2078,7 @@
             "semana": 40,
             "dia": 1,
             "contribuciones": 3,
-            "color": "#216e39"
+            "color": "#30a14e"
         },
         {
             "fecha": "2026-09-22",
@@ -2177,7 +2183,7 @@
             "semana": 42,
             "dia": 2,
             "contribuciones": 3,
-            "color": "#216e39"
+            "color": "#30a14e"
         },
         {
             "fecha": "2026-10-07",
@@ -2359,7 +2365,7 @@
             "semana": 46,
             "dia": 0,
             "contribuciones": 3,
-            "color": "#216e39"
+            "color": "#30a14e"
         },
         {
             "fecha": "2026-11-02",
@@ -2568,8 +2574,8 @@
             "fecha": "2026-12-01",
             "semana": 50,
             "dia": 2,
-            "contribuciones": 0,
-            "color": "#ebedf0"
+            "contribuciones": 2,
+            "color": "#40c463"
         },
         {
             "fecha": "2026-12-02",
@@ -2582,15 +2588,15 @@
             "fecha": "2026-12-03",
             "semana": 50,
             "dia": 4,
-            "contribuciones": 0,
-            "color": "#ebedf0"
+            "contribuciones": 1,
+            "color": "#9be9a8"
         },
         {
             "fecha": "2026-12-04",
             "semana": 50,
             "dia": 5,
-            "contribuciones": 0,
-            "color": "#ebedf0"
+            "contribuciones": 1,
+            "color": "#9be9a8"
         },
         {
             "fecha": "2026-12-05",
@@ -2617,43 +2623,57 @@
             "fecha": "2026-12-08",
             "semana": 51,
             "dia": 2,
-            "contribuciones": 0,
-            "color": "#ebedf0"
+            "contribuciones": 4,
+            "color": "#216e39"
         },
         {
             "fecha": "2026-12-09",
             "semana": 51,
             "dia": 3,
-            "contribuciones": 0,
-            "color": "#ebedf0"
+            "contribuciones": 1,
+            "color": "#9be9a8"
         },
         {
             "fecha": "2026-12-10",
             "semana": 51,
             "dia": 4,
-            "contribuciones": 0,
-            "color": "#ebedf0"
+            "contribuciones": 1,
+            "color": "#9be9a8"
         },
         {
             "fecha": "2026-12-11",
             "semana": 51,
             "dia": 5,
-            "contribuciones": 0,
-            "color": "#ebedf0"
+            "contribuciones": 1,
+            "color": "#9be9a8"
         },
         {
             "fecha": "2026-12-12",
             "semana": 51,
             "dia": 6,
             "contribuciones": 2,
-            "color": "#216e39"
+            "color": "#40c463"
         },
         {
             "fecha": "2026-12-13",
             "semana": 52,
             "dia": 0,
-            "contribuciones": 1,
+            "contribuciones": 2,
             "color": "#40c463"
+        },
+        {
+            "fecha": "2026-12-14",
+            "semana": 52,
+            "dia": 1,
+            "contribuciones": 1,
+            "color": "#9be9a8"
+        },
+        {
+            "fecha": "2026-12-15",
+            "semana": 52,
+            "dia": 2,
+            "contribuciones": 0,
+            "color": "#ebedf0"
         }
     ]
 }
