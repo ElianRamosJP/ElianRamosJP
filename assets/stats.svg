@@ -191,7 +191,7 @@
           font-size="34"
           font-weight="bold"
           text-anchor="start">
-        27
+        28
     </text>
     
     <line x1="40" y1="192"
@@ -380,7 +380,7 @@
           font-size="34"
           font-weight="bold"
           text-anchor="start">
-        34
+        35
     </text>
     
     <line x1="40" y1="293"
@@ -711,29 +711,29 @@
     </text>
     
         <rect x="125.30769230769229"
-              y="524.5"
+              y="524.7619047619048"
               width="24.0"
-              height="5.5"
+              height="5.238095238095238"
               rx="3"
               fill="url(#barGradient)">
 
             <animate attributeName="height"
                      from="0"
-                     to="5.5"
+                     to="5.238095238095238"
                      begin="1.16s"
                      dur="0.8s"
                      fill="freeze"/>
 
             <animate attributeName="y"
                      from="530"
-                     to="524.5"
+                     to="524.7619047619048"
                      begin="1.16s"
                      dur="0.8s"
                      fill="freeze"/>
 
         </rect>
         
-    <text x="137.3076923076923" y="518.5"
+    <text x="137.3076923076923" y="518.7619047619048"
           fill="#34D399"
           font-family="Consolas, monospace"
           font-size="9"
@@ -811,29 +811,29 @@
     </text>
     
         <rect x="199.15384615384613"
-              y="524.5"
+              y="524.7619047619048"
               width="24.0"
-              height="5.5"
+              height="5.238095238095238"
               rx="3"
               fill="url(#barGradient)">
 
             <animate attributeName="height"
                      from="0"
-                     to="5.5"
+                     to="5.238095238095238"
                      begin="1.32s"
                      dur="0.8s"
                      fill="freeze"/>
 
             <animate attributeName="y"
                      from="530"
-                     to="524.5"
+                     to="524.7619047619048"
                      begin="1.32s"
                      dur="0.8s"
                      fill="freeze"/>
 
         </rect>
         
-    <text x="211.15384615384613" y="518.5"
+    <text x="211.15384615384613" y="518.7619047619048"
           fill="#34D399"
           font-family="Consolas, monospace"
           font-size="9"
@@ -1011,29 +1011,29 @@
     </text>
     
         <rect x="346.8461538461538"
-              y="513.5"
+              y="514.2857142857143"
               width="24.0"
-              height="16.5"
+              height="15.714285714285714"
               rx="3"
               fill="url(#barGradient)">
 
             <animate attributeName="height"
                      from="0"
-                     to="16.5"
+                     to="15.714285714285714"
                      begin="1.6400000000000001s"
                      dur="0.8s"
                      fill="freeze"/>
 
             <animate attributeName="y"
                      from="530"
-                     to="513.5"
+                     to="514.2857142857143"
                      begin="1.6400000000000001s"
                      dur="0.8s"
                      fill="freeze"/>
 
         </rect>
         
-    <text x="358.8461538461538" y="507.5"
+    <text x="358.8461538461538" y="508.28571428571433"
           fill="#34D399"
           font-family="Consolas, monospace"
           font-size="9"
@@ -1061,29 +1061,29 @@
     </text>
     
         <rect x="383.7692307692307"
-              y="513.5"
+              y="514.2857142857143"
               width="24.0"
-              height="16.5"
+              height="15.714285714285714"
               rx="3"
               fill="url(#barGradient)">
 
             <animate attributeName="height"
                      from="0"
-                     to="16.5"
+                     to="15.714285714285714"
                      begin="1.72s"
                      dur="0.8s"
                      fill="freeze"/>
 
             <animate attributeName="y"
                      from="530"
-                     to="513.5"
+                     to="514.2857142857143"
                      begin="1.72s"
                      dur="0.8s"
                      fill="freeze"/>
 
         </rect>
         
-    <text x="395.7692307692307" y="507.5"
+    <text x="395.7692307692307" y="508.28571428571433"
           fill="#34D399"
           font-family="Consolas, monospace"
           font-size="9"
@@ -1111,29 +1111,29 @@
     </text>
     
         <rect x="420.6923076923076"
-              y="513.5"
+              y="514.2857142857143"
               width="24.0"
-              height="16.5"
+              height="15.714285714285714"
               rx="3"
               fill="url(#barGradient)">
 
             <animate attributeName="height"
                      from="0"
-                     to="16.5"
+                     to="15.714285714285714"
                      begin="1.8s"
                      dur="0.8s"
                      fill="freeze"/>
 
             <animate attributeName="y"
                      from="530"
-                     to="513.5"
+                     to="514.2857142857143"
                      begin="1.8s"
                      dur="0.8s"
                      fill="freeze"/>
 
         </rect>
         
-    <text x="432.6923076923076" y="507.5"
+    <text x="432.6923076923076" y="508.28571428571433"
           fill="#34D399"
           font-family="Consolas, monospace"
           font-size="9"
@@ -1161,29 +1161,29 @@
     </text>
     
         <rect x="457.6153846153846"
-              y="513.5"
+              y="514.2857142857143"
               width="24.0"
-              height="16.5"
+              height="15.714285714285714"
               rx="3"
               fill="url(#barGradient)">
 
             <animate attributeName="height"
                      from="0"
-                     to="16.5"
+                     to="15.714285714285714"
                      begin="1.88s"
                      dur="0.8s"
                      fill="freeze"/>
 
             <animate attributeName="y"
                      from="530"
-                     to="513.5"
+                     to="514.2857142857143"
                      begin="1.88s"
                      dur="0.8s"
                      fill="freeze"/>
 
         </rect>
         
-    <text x="469.6153846153846" y="507.5"
+    <text x="469.6153846153846" y="508.28571428571433"
           fill="#34D399"
           font-family="Consolas, monospace"
           font-size="9"
@@ -1239,7 +1239,7 @@
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        20
+        21
     </text>
     
     <text x="506.5384615384615" y="544"
@@ -1524,7 +1524,7 @@
           font-size="26"
           font-weight="bold"
           text-anchor="middle">
-        34
+        35
     </text>
     
     <text x="163.0" y="637"
@@ -1572,7 +1572,7 @@
           font-size="26"
           font-weight="bold"
           text-anchor="middle">
-        10 días
+        11 días
     </text>
     
     <text x="450.0" y="637"
@@ -1620,7 +1620,7 @@
           font-size="26"
           font-weight="bold"
           text-anchor="middle">
-        10 días
+        11 días
     </text>
     
     <text x="737.0" y="637"
@@ -1687,7 +1687,7 @@
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        Período: 2025-12-14 / 2026-12-18
+        Período: 2025-12-14 / 2026-12-19
     </text>
     
 
