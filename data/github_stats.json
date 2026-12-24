@@ -1,6 +1,6 @@
 {
     "usuario": "ElianRamosJP",
-    "actualizado": "2026-12-23T18:30:56.980559+00:00",
+    "actualizado": "2026-12-24T04:26:50.633128+00:00",
     "periodo": {
         "inicio": "2025-12-21",
         "fin": "2026-12-23"
@@ -9,45 +9,45 @@
         "repositorios": 6,
         "estrellas": 0,
         "forks": 0,
-        "commits": 34,
+        "commits": 36,
         "pull_requests": 0,
         "issues": 0,
         "revisiones": 0,
-        "contribuciones": 41
+        "contribuciones": 43
     },
     "rachas": {
-        "actual": 15,
-        "mas_larga": 15
+        "actual": 16,
+        "mas_larga": 16
     },
     "lenguajes": [
         {
             "nombre": "Svelte",
             "bytes": 175299,
-            "porcentaje": 45.9,
+            "porcentaje": 40.9,
             "color": "#FF3E00"
         },
         {
             "nombre": "Python",
             "bytes": 111913,
-            "porcentaje": 29.31,
+            "porcentaje": 26.11,
             "color": "#3776AB"
         },
         {
             "nombre": "JavaScript",
-            "bytes": 49592,
-            "porcentaje": 12.99,
+            "bytes": 69537,
+            "porcentaje": 16.23,
             "color": "#F7DF1E"
         },
         {
             "nombre": "CSS",
-            "bytes": 25577,
-            "porcentaje": 6.7,
+            "bytes": 39035,
+            "porcentaje": 9.11,
             "color": "#A78BFA"
         },
         {
             "nombre": "Otros",
-            "bytes": 19508,
-            "porcentaje": 5.11,
+            "bytes": 32771,
+            "porcentaje": 7.65,
             "color": "#64748B"
         }
     ],
@@ -102,7 +102,7 @@
         },
         {
             "mes": "2026-12",
-            "contribuciones": 27
+            "contribuciones": 29
         }
     ],
     "calendario": [
@@ -2679,8 +2679,8 @@
             "fecha": "2026-12-23",
             "semana": 52,
             "dia": 3,
-            "contribuciones": 0,
-            "color": "#ebedf0"
+            "contribuciones": 2,
+            "color": "#40c463"
         }
     ]
 }
