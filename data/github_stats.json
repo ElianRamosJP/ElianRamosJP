@@ -1,9 +1,9 @@
 {
     "usuario": "ElianRamosJP",
-    "actualizado": "2026-12-28T04:10:09.932573+00:00",
+    "actualizado": "2026-12-28T21:52:24.085759+00:00",
     "periodo": {
         "inicio": "2025-12-28",
-        "fin": "2026-12-27"
+        "fin": "2026-12-28"
     },
     "estadisticas": {
         "repositorios": 6,
@@ -23,31 +23,31 @@
         {
             "nombre": "Svelte",
             "bytes": 175299,
-            "porcentaje": 35.71,
+            "porcentaje": 28.8,
             "color": "#FF3E00"
         },
         {
-            "nombre": "Python",
-            "bytes": 111913,
-            "porcentaje": 22.8,
-            "color": "#3776AB"
-        },
-        {
             "nombre": "JavaScript",
-            "bytes": 98198,
-            "porcentaje": 20.01,
+            "bytes": 138914,
+            "porcentaje": 22.82,
             "color": "#F7DF1E"
         },
         {
+            "nombre": "Python",
+            "bytes": 123303,
+            "porcentaje": 20.26,
+            "color": "#3776AB"
+        },
+        {
             "nombre": "CSS",
-            "bytes": 56214,
-            "porcentaje": 11.45,
+            "bytes": 93592,
+            "porcentaje": 15.38,
             "color": "#A78BFA"
         },
         {
             "nombre": "Otros",
-            "bytes": 49237,
-            "porcentaje": 10.03,
+            "bytes": 77547,
+            "porcentaje": 12.74,
             "color": "#64748B"
         }
     ],
@@ -2660,6 +2660,13 @@
             "dia": 0,
             "contribuciones": 3,
             "color": "#30a14e"
+        },
+        {
+            "fecha": "2026-12-28",
+            "semana": 52,
+            "dia": 1,
+            "contribuciones": 0,
+            "color": "#ebedf0"
         }
     ]
 }

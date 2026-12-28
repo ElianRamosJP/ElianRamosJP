@@ -1301,7 +1301,7 @@
           font-size="11"
           font-weight="normal"
           text-anchor="end">
-        35.7%
+        28.8%
     </text>
     
     <rect x="574" y="420"
@@ -1312,14 +1312,14 @@
     
         <rect x="574"
               y="420"
-              width="101.4164"
+              width="81.792"
               height="6"
               rx="3"
               fill="#FF3E00">
 
             <animate attributeName="width"
                      from="0"
-                     to="101.4164"
+                     to="81.792"
                      begin="1.2s"
                      dur="1.2s"
                      fill="freeze"/>
@@ -1332,11 +1332,11 @@
           font-size="11"
           font-weight="normal"
           text-anchor="start">
-        Python
+        JavaScript
     </text>
     
     <text x="858" y="443"
-          fill="#3776AB"
+          fill="#F7DF1E"
           font-family="Consolas, monospace"
           font-size="11"
           font-weight="normal"
@@ -1352,14 +1352,14 @@
     
         <rect x="574"
               y="450"
-              width="64.752"
+              width="64.8088"
               height="6"
               rx="3"
-              fill="#3776AB">
+              fill="#F7DF1E">
 
             <animate attributeName="width"
                      from="0"
-                     to="64.752"
+                     to="64.8088"
                      begin="1.4s"
                      dur="1.2s"
                      fill="freeze"/>
@@ -1372,16 +1372,16 @@
           font-size="11"
           font-weight="normal"
           text-anchor="start">
-        JavaScript
+        Python
     </text>
     
     <text x="858" y="473"
-          fill="#F7DF1E"
+          fill="#3776AB"
           font-family="Consolas, monospace"
           font-size="11"
           font-weight="normal"
           text-anchor="end">
-        20.0%
+        20.3%
     </text>
     
     <rect x="574" y="480"
@@ -1392,14 +1392,14 @@
     
         <rect x="574"
               y="480"
-              width="56.8284"
+              width="57.5384"
               height="6"
               rx="3"
-              fill="#F7DF1E">
+              fill="#3776AB">
 
             <animate attributeName="width"
                      from="0"
-                     to="56.8284"
+                     to="57.5384"
                      begin="1.6s"
                      dur="1.2s"
                      fill="freeze"/>
@@ -1421,7 +1421,7 @@
           font-size="11"
           font-weight="normal"
           text-anchor="end">
-        11.4%
+        15.4%
     </text>
     
     <rect x="574" y="510"
@@ -1432,14 +1432,14 @@
     
         <rect x="574"
               y="510"
-              width="32.518"
+              width="43.6792"
               height="6"
               rx="3"
               fill="#A78BFA">
 
             <animate attributeName="width"
                      from="0"
-                     to="32.518"
+                     to="43.6792"
                      begin="1.8s"
                      dur="1.2s"
                      fill="freeze"/>
@@ -1461,7 +1461,7 @@
           font-size="11"
           font-weight="normal"
           text-anchor="end">
-        10.0%
+        12.7%
     </text>
     
     <rect x="574" y="540"
@@ -1472,14 +1472,14 @@
     
         <rect x="574"
               y="540"
-              width="28.4852"
+              width="36.181599999999996"
               height="6"
               rx="3"
               fill="#64748B">
 
             <animate attributeName="width"
                      from="0"
-                     to="28.4852"
+                     to="36.181599999999996"
                      begin="2.0s"
                      dur="1.2s"
                      fill="freeze"/>
@@ -1687,7 +1687,7 @@
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        Período: 2025-12-28 / 2026-12-27
+        Período: 2025-12-28 / 2026-12-28
     </text>
     
 
