@@ -648,7 +648,7 @@
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        Dic
+        Ene
     </text>
     
     <text x="63.46153846153846" y="555"
@@ -657,39 +657,39 @@
           font-size="8"
           font-weight="normal"
           text-anchor="middle">
-        25
+        26
     </text>
     
         <rect x="88.38461538461539"
-              y="530.0"
+              y="527.1794871794872"
               width="24.0"
-              height="0.0"
+              height="2.8205128205128203"
               rx="3"
               fill="url(#barGradient)">
 
             <animate attributeName="height"
                      from="0"
-                     to="0.0"
+                     to="2.8205128205128203"
                      begin="1.08s"
                      dur="0.8s"
                      fill="freeze"/>
 
             <animate attributeName="y"
                      from="530"
-                     to="530.0"
+                     to="527.1794871794872"
                      begin="1.08s"
                      dur="0.8s"
                      fill="freeze"/>
 
         </rect>
         
-    <text x="100.38461538461539" y="524.0"
+    <text x="100.38461538461539" y="521.1794871794872"
           fill="#34D399"
           font-family="Consolas, monospace"
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        0
+        1
     </text>
     
     <text x="100.38461538461539" y="544"
@@ -698,7 +698,7 @@
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        Ene
+        Feb
     </text>
     
     <text x="100.38461538461539" y="555"
@@ -711,35 +711,35 @@
     </text>
     
         <rect x="125.30769230769229"
-              y="527.1794871794872"
+              y="530.0"
               width="24.0"
-              height="2.8205128205128203"
+              height="0.0"
               rx="3"
               fill="url(#barGradient)">
 
             <animate attributeName="height"
                      from="0"
-                     to="2.8205128205128203"
+                     to="0.0"
                      begin="1.16s"
                      dur="0.8s"
                      fill="freeze"/>
 
             <animate attributeName="y"
                      from="530"
-                     to="527.1794871794872"
+                     to="530.0"
                      begin="1.16s"
                      dur="0.8s"
                      fill="freeze"/>
 
         </rect>
         
-    <text x="137.3076923076923" y="521.1794871794872"
+    <text x="137.3076923076923" y="524.0"
           fill="#34D399"
           font-family="Consolas, monospace"
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        1
+        0
     </text>
     
     <text x="137.3076923076923" y="544"
@@ -748,7 +748,7 @@
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        Feb
+        Mar
     </text>
     
     <text x="137.3076923076923" y="555"
@@ -761,35 +761,35 @@
     </text>
     
         <rect x="162.23076923076923"
-              y="530.0"
+              y="527.1794871794872"
               width="24.0"
-              height="0.0"
+              height="2.8205128205128203"
               rx="3"
               fill="url(#barGradient)">
 
             <animate attributeName="height"
                      from="0"
-                     to="0.0"
+                     to="2.8205128205128203"
                      begin="1.24s"
                      dur="0.8s"
                      fill="freeze"/>
 
             <animate attributeName="y"
                      from="530"
-                     to="530.0"
+                     to="527.1794871794872"
                      begin="1.24s"
                      dur="0.8s"
                      fill="freeze"/>
 
         </rect>
         
-    <text x="174.23076923076923" y="524.0"
+    <text x="174.23076923076923" y="521.1794871794872"
           fill="#34D399"
           font-family="Consolas, monospace"
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        0
+        1
     </text>
     
     <text x="174.23076923076923" y="544"
@@ -798,7 +798,7 @@
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        Mar
+        Abr
     </text>
     
     <text x="174.23076923076923" y="555"
@@ -811,35 +811,35 @@
     </text>
     
         <rect x="199.15384615384613"
-              y="527.1794871794872"
+              y="530.0"
               width="24.0"
-              height="2.8205128205128203"
+              height="0.0"
               rx="3"
               fill="url(#barGradient)">
 
             <animate attributeName="height"
                      from="0"
-                     to="2.8205128205128203"
+                     to="0.0"
                      begin="1.32s"
                      dur="0.8s"
                      fill="freeze"/>
 
             <animate attributeName="y"
                      from="530"
-                     to="527.1794871794872"
+                     to="530.0"
                      begin="1.32s"
                      dur="0.8s"
                      fill="freeze"/>
 
         </rect>
         
-    <text x="211.15384615384613" y="521.1794871794872"
+    <text x="211.15384615384613" y="524.0"
           fill="#34D399"
           font-family="Consolas, monospace"
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        1
+        0
     </text>
     
     <text x="211.15384615384613" y="544"
@@ -848,7 +848,7 @@
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        Abr
+        May
     </text>
     
     <text x="211.15384615384613" y="555"
@@ -898,7 +898,7 @@
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        May
+        Jun
     </text>
     
     <text x="248.07692307692304" y="555"
@@ -948,7 +948,7 @@
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        Jun
+        Jul
     </text>
     
     <text x="285.0" y="555"
@@ -961,35 +961,35 @@
     </text>
     
         <rect x="309.9230769230769"
-              y="530.0"
+              y="521.5384615384615"
               width="24.0"
-              height="0.0"
+              height="8.461538461538462"
               rx="3"
               fill="url(#barGradient)">
 
             <animate attributeName="height"
                      from="0"
-                     to="0.0"
+                     to="8.461538461538462"
                      begin="1.56s"
                      dur="0.8s"
                      fill="freeze"/>
 
             <animate attributeName="y"
                      from="530"
-                     to="530.0"
+                     to="521.5384615384615"
                      begin="1.56s"
                      dur="0.8s"
                      fill="freeze"/>
 
         </rect>
         
-    <text x="321.9230769230769" y="524.0"
+    <text x="321.9230769230769" y="515.5384615384615"
           fill="#34D399"
           font-family="Consolas, monospace"
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        0
+        3
     </text>
     
     <text x="321.9230769230769" y="544"
@@ -998,7 +998,7 @@
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        Jul
+        Ago
     </text>
     
     <text x="321.9230769230769" y="555"
@@ -1048,7 +1048,7 @@
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        Ago
+        Sep
     </text>
     
     <text x="358.8461538461538" y="555"
@@ -1098,7 +1098,7 @@
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        Sep
+        Oct
     </text>
     
     <text x="395.7692307692307" y="555"
@@ -1148,7 +1148,7 @@
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        Oct
+        Nov
     </text>
     
     <text x="432.6923076923076" y="555"
@@ -1161,35 +1161,35 @@
     </text>
     
         <rect x="457.6153846153846"
-              y="521.5384615384615"
+              y="420.0"
               width="24.0"
-              height="8.461538461538462"
+              height="110.0"
               rx="3"
               fill="url(#barGradient)">
 
             <animate attributeName="height"
                      from="0"
-                     to="8.461538461538462"
+                     to="110.0"
                      begin="1.88s"
                      dur="0.8s"
                      fill="freeze"/>
 
             <animate attributeName="y"
                      from="530"
-                     to="521.5384615384615"
+                     to="420.0"
                      begin="1.88s"
                      dur="0.8s"
                      fill="freeze"/>
 
         </rect>
         
-    <text x="469.6153846153846" y="515.5384615384615"
+    <text x="469.6153846153846" y="414.0"
           fill="#34D399"
           font-family="Consolas, monospace"
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        3
+        39
     </text>
     
     <text x="469.6153846153846" y="544"
@@ -1198,7 +1198,7 @@
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        Nov
+        Dic
     </text>
     
     <text x="469.6153846153846" y="555"
@@ -1211,35 +1211,35 @@
     </text>
     
         <rect x="494.5384615384615"
-              y="420.0"
+              y="530.0"
               width="24.0"
-              height="110.0"
+              height="0.0"
               rx="3"
               fill="url(#barGradient)">
 
             <animate attributeName="height"
                      from="0"
-                     to="110.0"
+                     to="0.0"
                      begin="1.96s"
                      dur="0.8s"
                      fill="freeze"/>
 
             <animate attributeName="y"
                      from="530"
-                     to="420.0"
+                     to="530.0"
                      begin="1.96s"
                      dur="0.8s"
                      fill="freeze"/>
 
         </rect>
         
-    <text x="506.5384615384615" y="414.0"
+    <text x="506.5384615384615" y="524.0"
           fill="#34D399"
           font-family="Consolas, monospace"
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        39
+        0
     </text>
     
     <text x="506.5384615384615" y="544"
@@ -1248,7 +1248,7 @@
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        Dic
+        Ene
     </text>
     
     <text x="506.5384615384615" y="555"
@@ -1257,7 +1257,7 @@
           font-size="8"
           font-weight="normal"
           text-anchor="middle">
-        26
+        27
     </text>
     
     </g>
@@ -1687,7 +1687,7 @@
           font-size="9"
           font-weight="normal"
           text-anchor="middle">
-        Período: 2025-12-28 / 2026-12-31
+        Período: 2025-12-28 / 2027-01-01
     </text>
     
 
